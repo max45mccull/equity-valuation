@@ -1105,9 +1105,10 @@ with right:
             st.markdown("""
             Built using Python, Streamlit, Pandas, and Altair.""")
 
-            st.markdown(st.link_button("""
+            st.link_button(
             "View Source Code on GitHub",
-            "https://github.com/max45mccull/equity-valuation"""))
+            "https://github.com/max45mccull/equity-valuation"
+            )
 
             st.caption("""December 31, 2026 | Max McCullough. All rights reserved.
             This application was developed for educational and analytical
