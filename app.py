@@ -1105,8 +1105,9 @@ with right:
             st.markdown("""
             Built using Python, Streamlit, Pandas, and Altair.
 
-            The Python source code and model architecture are available
-            on [GitHub](YOUR_REPOSITORY_URL).""")
+            st.link_button(
+            "View Source Code on GitHub",
+            "https://github.com/max45mccull/equity-valuation")
 
             st.caption("""© December 28, 2026 | Max McCullough. All rights reserved.
             This application was developed for educational and analytical
